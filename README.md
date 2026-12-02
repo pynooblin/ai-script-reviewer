@@ -123,7 +123,7 @@ cp -r ai-script-reviewer ~/.claude/skills/
 
 ---
 
-本 skill 最佳适配 [ClawWork](https://xiemoai.com/)
+本 skill 最佳适配 [QuakoWork](https://quakowork.com/)
 
 </div>
 

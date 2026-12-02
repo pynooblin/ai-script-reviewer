@@ -144,6 +144,6 @@ MIT License
 
 ![微信二维码](assets/wechat-qr.jpg)
 
-此skill最佳适配ClawWork，官网：https://xiemoai.com/
+此skill最佳适配QuakoWork，官网：https://quakowork.com/
 
 更新记录：2026-12-02 法规基线更新至 2026-12-02，改动范围见 [regulation-timeline.md](references/regulation-timeline.md) 第五节。
